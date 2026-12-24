@@ -225,9 +225,8 @@ return [
             /*
              * Allows to generate specs either for OpenAPI 3.0.0 or OpenAPI 3.1.0.
              * By default the spec will be in version 3.0.0
-             * Keep the fallback independent of the package for published configurations.
              */
-            'open_api_spec_version' => env('L5_SWAGGER_OPEN_API_SPEC_VERSION', '3.0.0'),
+            'open_api_spec_version' => env('L5_SWAGGER_OPEN_API_SPEC_VERSION'),
         ],
 
         /*
